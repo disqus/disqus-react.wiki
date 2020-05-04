@@ -4,6 +4,7 @@
    3. [I'm having issues getting the components to load on localhost.](#im-having-issues-getting-the-components-to-load-on-localhost)
    4. [The comment count isn't updating when there's a new comment.](#the-comment-count-isnt-updating-when-theres-a-new-comment)
    5. [My website supports light/dark themes, how can I get the comment section to adapt when the theme changes?](#my-website-supports-lightdark-themes-how-can-i-get-the-comment-section-to-adapt-when-the-theme-changes)
+   6. [What languages are supported by the `language` prop?](#what-languages-are-supported-by-the-language-prop)
 
 
 #### What is my Disqus `shortname`?  
@@ -24,4 +25,7 @@ The `CommentCount` component relies on a Disqus script that is currently being p
 While the Disqus universal embed script does not support dynamically assigning themes, you can achieve this functionality by setting the *Color scheme* to *Auto* in the [Disqus settings](https://disqus.com/admin/settings/general/) and passing the current `theme` variable to the `DiscussionEmbed` component.  
 This way when the website theme switches, the component will recognize the change in props and update the component. At which time, the current theme will be detected and the theme of the comment section will be updated accordingly.  
 
+#### What languages are supported by the `language` prop?
+A full list of the languages that are supported by Disqus can be found in the [Disqus project on Transifex](https://www.transifex.com/projects/p/disqus/) and you can find the language code for each supported language in the [Transifex Language List](https://www.transifex.com/explore/languages/).   
+>***Note:*** Depending on the completeness of the translation for a given language and the release of language support from Disqus, the strings displayed on discussion thread UI may not be completely translated.
 
